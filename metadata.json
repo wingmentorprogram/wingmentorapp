@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Copy of WingMentor",
+  "description": "A comprehensive aviation mentorship and management platform for pilots.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
